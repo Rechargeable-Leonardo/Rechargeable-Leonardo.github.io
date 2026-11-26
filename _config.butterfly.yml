@@ -315,7 +315,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text:
+  custom_text: '<a href="https://icp.gov.moe/?keyword=20261066" target="_blank">萌ICP备20261066号</a>'
 
 # --------------------------------------
 # Aside Settings
