@@ -47,13 +47,13 @@ date: 2026-12-11 20:00:00
 <details>
 <summary><b>视觉方向例图：EVE斯特修斯级、星之提督 (时空中的绘旅人，仅参考服设)、姬子·启行(崩坏星穹铁道)、艾丝妲 (崩坏星穹铁道，仅参考武器)</b></summary>
 
-![EVE斯特修斯级](/img/portfolio/d374ddfbd5_files/pic1.png "EVE斯特修斯级")
+![EVE斯特修斯级](/img/portfolio/d374ddfbd5_files/pic1.jpg "EVE斯特修斯级")
 
-![星之提督](/img/portfolio/d374ddfbd5_files/pic2.png "星之提督-时空中的绘旅人，仅参考服设")
+![星之提督](/img/portfolio/d374ddfbd5_files/pic2.jpg "星之提督-时空中的绘旅人，仅参考服设")
 
-![EVE斯特修斯级](/img/portfolio/d374ddfbd5_files/pic3.png "姬子·启行-崩坏星穹铁道")
+![姬子·启行](/img/portfolio/d374ddfbd5_files/pic3.png "姬子·启行-崩坏星穹铁道")
 
-![EVE斯特修斯级](/img/portfolio/d374ddfbd5_files/pic4.png "艾丝妲-崩坏星穹铁道，仅参考武器")
+![艾丝妲](/img/portfolio/d374ddfbd5_files/pic4.jpg "艾丝妲-崩坏星穹铁道，仅参考武器")
 </details>
 
 - 外貌剪影：身形高挑、姿态舒展而自信。服装以现代航天制服为内搭，外披长款海军大衣，通过舰长肩章、宽阔披肩与不对称衣摆形成鲜明轮廓，兼具传奇航海家的威仪与都市潮流感。
@@ -64,11 +64,11 @@ date: 2026-12-11 20:00:00
 	3. 罗盘斗篷扣：将古典罗盘嵌入海军大衣的斗篷扣位置，以实体机械刻度和晨星纹章强化航海家的身份辨识度
 
 <details>
-<summary><b>视觉元素例图</b></summary>
+<summary><b>视觉元素例图：浑天仪、老式罗盘</b></summary>
 
-![浑天仪](/img/portfolio/d374ddfbd5_files/pic5.png "浑天仪")
+![浑天仪](/img/portfolio/d374ddfbd5_files/pic5.jpg "浑天仪")
 
-![老式罗盘](/img/portfolio/d374ddfbd5_files/pic6.png "老式罗盘")
+![老式罗盘](/img/portfolio/d374ddfbd5_files/pic6.jpg "老式罗盘")
 </details>
 
 - 武器机械细节：可展开式的航路测绘装置(形制参考《崩坏：星穹铁道》艾丝妲的武器)，体现为"天文观测仪器 / 星轨指挥仪"，兼具指挥杖、观测仪、展开式星图终端三种印象的复合武装
@@ -92,9 +92,9 @@ date: 2026-12-11 20:00:00
 		- 场景变化：在画面上叠加一层星空滤镜，游戏界面边缘浮现大型浑天仪的局部仪轨，无需完整显示浑天仪结构；边缘仪轨缓慢旋转，配合发光刻度与星辰节点，营造整个战场被纳入浑天仪内部的视觉效果；需要保持敌我单位、地形及关键战斗信息的可读性。
 
 <details>
-<summary><b>AI草图</b></summary>
+<summary><b>草图(由GPT生成，包含人设和动作设计2部分)</b></summary>
 
-![人设](/img/portfolio/d374ddfbd5_files/pic7.png "人设)
+![人设](/img/portfolio/d374ddfbd5_files/pic7.png "人设")
 
 ![动作](/img/portfolio/d374ddfbd5_files/pic8.png "动作")
 </details>
