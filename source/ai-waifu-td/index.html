@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#142c39">
+<title>星环守卫 · AI 娘环绕防御</title>
+<link rel="icon" href="art/core.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game" aria-label="星环守卫">
+  <canvas id="field" aria-label="环绕战场，选择角色后点击地面移动，点击敌人集火"></canvas>
+  <div id="shade"></div>
+  <header id="hud">
+    <div class="economy">
+      <span class="plate" title="每次击退敌人可获得金币"><i data-icon="gold"></i><b id="gold">—</b><small>金币</small></span>
+      <button class="plate" id="army" title="选中全体军团 (G)" aria-label="选中全体军团"><i data-icon="helmet"></i><b id="pop">—</b><small>军团</small></button>
+    </div>
+    <div id="waveplate" class="plate">
+      <div class="strip"><span id="phase">布防阶段</span><b>波次 <strong id="wave">01</strong><span> / 05</span></b><span class="hptext">核心耐久 <b id="hp">—</b></span></div>
+      <div class="life"><i id="life"></i></div>
+      <div id="waveprog"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div id="meters"><span class="plate">DPS <b id="dps">0</b></span><span class="plate">击退 <b id="kills">0</b></span></div>
+    <nav id="controls">
+      <button class="plate" id="speed" title="切换战斗速度 (F)" aria-label="切换战斗速度"><i data-icon="speed"></i><span>1×</span></button>
+      <button class="plate" id="sound" title="切换音效" aria-label="切换音效"><i data-icon="audio"></i></button>
+      <button class="plate" id="guide" title="操作指南 (H)" aria-label="操作指南"><i data-icon="help"></i></button>
+      <button class="plate" id="pause" title="暂停 (空格)" aria-label="暂停"><i data-icon="pause"></i></button>
+    </nav>
+  </header>
+  <div id="notice" role="status"></div>
+  <footer>
+    <div id="context">
+      <div id="tooltip" hidden></div>
+      <div id="orders" hidden></div>
+      <div id="hint"></div>
+    </div>
+    <div id="dock">
+      <div class="services">
+        <button class="plate action" id="recruit"><i data-icon="recruit"></i><b>征召</b><small><i data-icon="gold"></i><span>—</span></small></button>
+        <button class="plate action" id="repair"><i data-icon="repair"></i><b>修复</b><small><i data-icon="gold"></i><span>—</span></small></button>
+      </div>
+      <div id="roster" aria-label="角色编队"></div>
+      <button id="launch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3 20 12 4 21Z"/></svg><b>开始战斗</b><kbd>空格</kbd></button>
+      <button id="battleStatus" class="plate" hidden><span>剩余敌人 <b id="left">—</b></span><small>查看战报</small></button>
+    </div>
+  </footer>
+  <div id="overlay" hidden>
+    <section role="dialog" aria-modal="true" aria-labelledby="title">
+      <h2 id="title"></h2>
+      <div id="dialog"></div>
+    </section>
+  </div>
+</main>
+<script src="icons.js"></script>
+<script src="emblems.js"></script>
+<script src="sim.js"></script>
+<script src="render.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
