@@ -33,6 +33,7 @@ skip_render:
   - ./3rchmweb/**
   - ai-waifu-td/**
   - Takashima-Ekidan/**
+  - cat-src/**
 
 # Writing
 new_post_name: :title.md # File name of new posts
